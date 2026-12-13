@@ -235,6 +235,17 @@
         }
       ],
       "Description": "Shows configured preloads in the instance"
+    },
+    {
+      "Name": "ClickIt",
+      "OriginalAuthor": "Arecurius0",
+      "Repositories": [
+        {
+          "Author": "Barragek0",
+          "Name": "ClickIt"
+        }
+      ],
+      "Description": "Clicks items and (almost) every mechanic for you"
     }
   ]
 }
