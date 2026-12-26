@@ -246,6 +246,17 @@
         }
       ],
       "Description": "Clicks items and (almost) every mechanic for you"
+    },
+    {
+      "Name": "EssenceHelper",
+      "OriginalAuthor": "zyeesi",
+      "Repositories": [
+        {
+          "Author": "zyeesi",
+          "Name": "EssenceHelper"
+        }
+      ],
+      "Description": "Essence price overlay and corruption profit calculation"
     }
   ]
 }
